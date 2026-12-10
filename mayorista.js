@@ -3,7 +3,7 @@
    Lo guarda el editor de la web (pestaña Mayorista). Es una lista aparte del menú:
    secciones, productos, ingredientes, precio mayorista y precio al público
    (este último se muestra tachado). Sin precio mayorista = "Precio a consultar".
-   Última edición: 29/10/2026, 20:45:39
+   Última edición: 10/12/2026, 19:00:00
    ===================================================================== */
 
 window.KOBU_MAYORISTA = {
@@ -60,13 +60,6 @@ window.KOBU_MAYORISTA = {
           ingredientes: "Harina, Azúcar, Leche, Aceite, Chips de chocolate, Huevos, Esencia de Vainilla."
         },
         {
-          id: "naranja-miel",
-          nombre: "Naranja y miel",
-          precio: 3300,
-          precioPublico: 4000,
-          ingredientes: "Harina, Azúcar, Leche, Aceite, Miel, Huevos, Ralladura de Naranja."
-        },
-        {
           id: "budin-xl",
           nombre: "Budín XL",
           descripcion: "Cualquiera de los sabores clásicos, en tamaño grande.",
@@ -108,7 +101,7 @@ window.KOBU_MAYORISTA = {
           ingredientes: "Harina, Azúcar, Leche, Aceite, Licor de dulce de leche, Huevos, Esencia de Vainilla."
         },
         {
-          id: "nuevo-producto",
+          id: "naranja-miel",
           nombre: "Naranja y miel",
           ingredientes: "Harina, Azúcar, Leche, Aceite, Miel, Huevos, Ralladura de Naranja.",
           precio: 6900,
@@ -120,7 +113,7 @@ window.KOBU_MAYORISTA = {
       id: "bocaditos",
       titulo: "Bocaditos",
       cursiva: "dulces & salados",
-      bajada: "Brownies, lemonies, kobulitos y skoncitos",
+      bajada: "Brownies, lemonies, cuadraditos y skoncitos",
       icono: "cafe",
       productos: [
         {

@@ -4,7 +4,7 @@
    el editor, pero también se puede editar a mano con cuidado:
    · textos entre comillas, precios solo con números, una coma después de cada cosa.
    · no cambies los "id" de lo que ya existe.
-   Última edición: 24/10/2026, 11:05:00
+   Última edición: 10/12/2026, 19:00:00
    ===================================================================== */
 
 window.KOBU = {
@@ -18,7 +18,6 @@ window.KOBU = {
     mapaInsertado: "https://maps.app.goo.gl/aCKFyeyAduLqRwaE9"
   },
   mostrarAlergenos: false,
-  estadisticas: "kobudulce",
   categorias: [
     {
       id: "clasicos",
@@ -291,6 +290,20 @@ window.KOBU = {
               nombre: "Cada bolsita",
               detalle: "8 unidades",
               precio: 2600
+            }
+          ],
+          alergenos: []
+        },
+        {
+          id: "pepas-membrillo",
+          nombre: "Pepas de membrillo",
+          descripcion: "Clásicas pepas caseras con dulce de membrillo.",
+          variantes: [
+            {
+              id: "bolsita",
+              nombre: "Cada bolsita",
+              detalle: "8 unidades",
+              precio: 2000
             }
           ],
           alergenos: []
