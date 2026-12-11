@@ -3,11 +3,11 @@
    Lo guarda el editor de la web (pestaña Mayorista). Es una lista aparte del menú:
    secciones, productos, ingredientes, precio mayorista y precio al público
    (este último se muestra tachado). Sin precio mayorista = "Precio a consultar".
-   Última edición: 10/12/2026, 19:00:00
+   Última edición: 10/12/2026, 23:59:00
    ===================================================================== */
 
 window.KOBU_MAYORISTA = {
-  actualizado: "2026-10-29",
+  actualizado: "2026-12-10",
   categorias: [
     {
       id: "clasicos",
@@ -113,7 +113,7 @@ window.KOBU_MAYORISTA = {
       id: "bocaditos",
       titulo: "Bocaditos",
       cursiva: "dulces & salados",
-      bajada: "Brownies, lemonies, cuadraditos y skoncitos",
+      bajada: "Brownies, lemonies, cuadraditos, skoncitos y pepas",
       icono: "cafe",
       productos: [
         {
@@ -169,6 +169,44 @@ window.KOBU_MAYORISTA = {
               precioPublico: 2600
             }
           ]
+        },
+        {
+          id: "pepas-membrillo",
+          nombre: "Pepas de membrillo",
+          descripcion: "Clásicas pepas caseras con dulce de membrillo.",
+          variantes: [
+            {
+              id: "bolsita",
+              nombre: "Cada bolsita",
+              detalle: "8 unidades",
+              precio: 1700,
+              precioPublico: 2000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "panes",
+      titulo: "Panes",
+      cursiva: "de molde",
+      icono: "canasta",
+      nota: "800 g · 30 x 10 cm",
+      bajada: "Sin conservantes, sin aditivos, hechos a mano",
+      productos: [
+        {
+          id: "pan-blanco",
+          nombre: "Pan de molde blanco",
+          precio: 4200,
+          precioPublico: 5000,
+          ingredientes: "Harina, Agua, Azúcar, Aceite, Sal, Levadura."
+        },
+        {
+          id: "pan-integral",
+          nombre: "Pan integral con semillas",
+          precio: 5600,
+          precioPublico: 6800,
+          ingredientes: "Harina integral, Harina, Agua, Semillas de girasol, lino y sésamo, Aceite, Azúcar, Sal, Levadura."
         }
       ]
     }

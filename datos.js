@@ -4,7 +4,7 @@
    el editor, pero también se puede editar a mano con cuidado:
    · textos entre comillas, precios solo con números, una coma después de cada cosa.
    · no cambies los "id" de lo que ya existe.
-   Última edición: 10/12/2026, 19:00:00
+   Última edición: 10/12/2026, 23:59:00
    ===================================================================== */
 
 window.KOBU = {
@@ -306,6 +306,32 @@ window.KOBU = {
               precio: 2000
             }
           ],
+          alergenos: []
+        }
+      ]
+    },
+    {
+      id: "panes",
+      pestana: "Panes de molde",
+      titulo: "Panes",
+      cursiva: "de molde",
+      nota: "Sin conservantes, sin aditivos, hechos a mano",
+      etiquetaNegocios: "Por unidad",
+      productos: [
+        {
+          id: "pan-blanco",
+          nombre: "Pan de molde blanco",
+          subtitulo: "800 g · 30 x 10 cm",
+          descripcion: "Miga suave y pareja, ideal para tostadas y sándwiches.",
+          precio: 5000,
+          alergenos: []
+        },
+        {
+          id: "pan-integral",
+          nombre: "Pan integral con semillas",
+          subtitulo: "800 g · 30 x 10 cm",
+          descripcion: "Mitad harina integral, con girasol, lino y sésamo.",
+          precio: 6800,
           alergenos: []
         }
       ]
